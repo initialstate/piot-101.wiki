@@ -30,7 +30,7 @@ The output of your temperature sensor is now being written to a file on your Pi.
 $ cd /sys/bus/w1/devices
 ```
 
-In this directory, there will be a sub-directory that starts with “28-“. What comes after the “28-” is the serial number of your sensor. cd into that directory. Inside this directory, a file named w1_slave contains the output of your sensor. The contents of this file will look something like this (you can use nano to view the contents of the file):
+In this directory, there will be a sub-directory that starts with “28-“. What comes after the “28-” is the serial number of your sensor. cd into that directory. Inside this directory, a file named w1_slave contains the output of your sensor. The contents of this file will look something like this (use nano to view the contents of the file):
 
 ```
 ￼a2 01 4b 46 7f ff 0e 10 d8 : crc=d8 YES 
