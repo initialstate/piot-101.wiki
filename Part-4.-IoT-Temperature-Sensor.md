@@ -6,7 +6,7 @@ We made a “Hello World!” Python script in [Section 2](Part-2.-Hello-World). 
 
 The DS18B20 temperature sensor works well with the Raspberry Pi because it has a digital output, and the Pi has no on-board analog to digital convertors (ADC). Raspbian includes an interface to read the output of the sensor. We just have to write a little code to grab and parse out the temperature.
 
-> **NOTE:** To ensure you have the latest code samples, ensure you've performed a `git pull` in your code directory. If you are working out of your own fork, make sure you merge any upstream changes.
+> **NOTE:** If you are going through this at home: To ensure you have the latest code samples, ensure you've performed a `git pull` in your code directory. If you are working out of your own fork, make sure you merge any upstream changes.
 
 This Section will cover:
 
