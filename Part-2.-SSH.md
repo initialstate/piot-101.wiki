@@ -19,6 +19,7 @@ We will be using the `ssh` protocol to communicate with our Pi over the local ne
 > SSH stands for Secure Shell and allows us to remotely log into our Pi and run commands.
 
 If you're on Linux of Mac, the `ssh` tool comes standard. If you're on Windows, you'll need a client. We recommend [PuTTY](http://www.putty.org/) which can be downloaded from putty.org.
+> As of the Nov, 2016 release of Raspbian, SSH is disabled by default on your Raspberry Pi. To enable SSH, follow the instructions at https://www.raspberrypi.org/documentation/remote-access/ssh/
 
 ### Step 3: (Lunix/Mac) SSH
 
