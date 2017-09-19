@@ -1,6 +1,6 @@
 ![Temperature sensor Breadboard](img/IMG_3907.JPG)
 
-##Overview
+## Overview
 
 We made a “Hello World!” Python script in [Section 2](Part-2.-Hello-World). Setting up a Pi to stream temperature to a cloud service is quickly becoming the de facto IoT “Hello World!” project.
 
