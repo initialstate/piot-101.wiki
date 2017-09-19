@@ -22,4 +22,4 @@ service
 
 If you get stuck, send us an email at [piot@initialstate.com](mailto:piot@initialstate.com), and we will be happy to help.
 
-[Part 1: Unboxing & Setup >>](Part 1. Unboxing & Setup)
+[Part 1: Unboxing & Setup >>](Part-1.-Unboxing-&-Setup)
