@@ -23,10 +23,10 @@ If you're on Linux of Mac, the `ssh` tool comes standard. If you're on Windows, 
 
 ### Step 3: (Linux/Mac) SSH
 
-####a. Open a Terminal
+#### a. Open a Terminal
 On your laptop, open up your favorite terminal (if you don't have a favorite, just use the built in Terminal app).
 
-####b. SSH
+#### b. SSH
 Enter the command (replace `<ip_address>` with the IP address of the pi):
 
 ```
@@ -35,7 +35,7 @@ $ ssh pi@<ip_address>
 
 This will attempt to connect to your Pi using the specified IP address and login with the username ‘pi’. 
 
-####c. Accept fingerprint
+#### c. Accept fingerprint
 The first time you login to your Pi, you will receive a message similar to the following:
 
 ```
@@ -54,24 +54,24 @@ After you get here, you can skip to **After connecting**.
 
 ### Step 3: (Windows) SSH with PuTTY
 
-####a. Install PuTTY
+#### a. Install PuTTY
 If you do not have PuTTY or a similar tty application for Windows, you'll need to install it from http://www.putty.org/
 
-####b. Configure PuTTY session
+#### b. Configure PuTTY session
 Start the `putty.exe` and in the "Host Name (or IP address)" we'll put the Pi's IP address. Leave the "Port" set to 22 (this is the default port for the SSH protocol). After configuring, click "Open".
 
 ![Putty Configuration](img/putty_config.png)
 
 >image sourced from [adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-6-using-ssh/ssh-under-windows)
 
-####c. Accept fingerprint
+#### c. Accept fingerprint
 If this is your first time connecting to the Pi from your computer, you'll see a Security Alert similar to the following asking you to verify and accept the Pi's RSA fingerprint. Click "Yes".
 
 ![Putty Security Alert](img/putty_warning.png)
 
 >image sourced from [adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-6-using-ssh/ssh-under-windows)
 
-####d. Successful SSH
+#### d. Successful SSH
 After connecting, you should see a terminal-like window similar to the following
 
 ![Putty Success](img/putty_connected.png)
