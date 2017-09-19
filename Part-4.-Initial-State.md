@@ -1,9 +1,9 @@
 We not only want to see what the current temperature is from our DS18B20 sensor, but we want to stream the temperature to a cloud service so we can see a pretty visualization of the current and past temperature data. Our temperature data needs a destination. We will use Initial State as that destination.
 
-###Step 1: Register for Initial State Account
+### Step 1: Register for Initial State Account
 Go to  [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/) and create a new account.
 
-###Step 2: Install the ISStreamer
+### Step 2: Install the ISStreamer
 Install the Initial State Python module onto your Pi:
 
 At a command prompt (don’t forget to SSH into your Pi first), run the following command:
@@ -13,7 +13,7 @@ $ cd /home/pi/
 $ \curl -sSL https://get.initialstate.com/python -o - | sudo bash
 ```
 
-###Step 3: Make some Automagic
+### Step 3: Make some Automagic
 
 After Step 2 you will see something similar to the following output to the screen:
 
@@ -46,7 +46,7 @@ You can either type `./is_example.py` or hit enter to accept the default.
 
 You will be prompted for your username and password that you just created when you registered your Initial State account. Enter both and the installation will complete.
 
-###Step 4: Access Keys
+### Step 4: Access Keys
 Let’s take a look at the example script that was created.
 
 
@@ -61,14 +61,14 @@ On line 15, you will see a line that starts with `streamer = Streamer(bucket_ ..
 
 Every time you create a data stream, that access key will direct that data stream to your account (so don’t share your key with anyone).
 
-###Step 5: Run the Example
+### Step 5: Run the Example
 Run the test script to make sure we can create a data stream to your Initial State account. Run the following:
 
 ```
 $ python is_example.py
 ```
 
-###Step 6: Profit
+### Step 6: Profit
 Go back to your Initial State account in your web browser. A new data bucket called “Python Stream Example” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and then click on the Waves icon to view the test data.
 
 ![Example Stream Screenshot](img/example-stream.png)
