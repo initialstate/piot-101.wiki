@@ -1,4 +1,4 @@
-![Breadboard](img/Breadboard Mockup wGPIO Ribbon.png)
+![Breadboard](img/Breadboard%20Mockup%20wGPIO%20Ribbon.png)
 
 A breadboard allows you to wire up circuits by plugging in components and wires into the holes of the board. Components are connected together by being either on the same column if they are plugged into the outer two columns of the board or by being on the same row if they are plugged into the inner 10 columns of the board included in the Canakit Pi starter kit. The red rectangles above outline rows and columns that are physically connected together.
 
