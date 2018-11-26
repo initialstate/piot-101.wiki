@@ -1,7 +1,7 @@
 We not only want to see what the current temperature is from our DS18B20 sensor, but we want to stream the temperature to a cloud service so we can see a pretty visualization of the current and past temperature data. Our temperature data needs a destination. We will use Initial State as that destination.
 
 ### Step 1: Register for Initial State Account
-Go to  [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/) and create a new account.
+Go [here](https://api.init.st/auth/#/register/?client=https:%2F%2Fiot.app.initialstate.com%2Fcb%2Fauth?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Piot%20101%20-%20%5BSU%5D%20-%20Sign%20up%20for%20account) to create a new account.
 
 ### Step 2: Install the ISStreamer
 Install the Initial State Python module onto your Pi:
